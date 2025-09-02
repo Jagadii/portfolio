@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jagadeesh | Portfolio</title>
+  <style>
+   
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background: #f4f7fb;
+      color: #333;
+      line-height: 1.6;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+   
+    header {
+      background: #1a2a40;
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+    }
+    nav h1 {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    nav ul li a {
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav ul li a:hover {
+      color: #4fc3f7;
+    }
+
+   
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #1a2a40;
+      border-bottom: 2px solid #ddd;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    
+    #home {
+      text-align: center;
+      padding: 80px 20px;
+    }
+    #home h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    #home p {
+      font-size: 1.2rem;
+      color: #555;
+    }
+
+   
+    #about p {
+      font-size: 1.1rem;
+      max-width: 800px;
+    }
+
+    
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .skill {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .skill h3 {
+      margin-bottom: 10px;
+    }
+    
+.profile-pic {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #4fc3f7;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  margin-bottom: 20px;
+}
+    .progress {
+      background: #ddd;
+      border-radius: 20px;
+      overflow: hidden;
+      height: 10px;
+    }
+    .progress div {
+      height: 100%;
+      background: #4fc3f7;
+    }
+
+    
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .project-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      transition: transform 0.3s;
+    }
+    .project-card:hover {
+      transform: translateY(-5px);
+    }
+    .project-card h3 {
+      margin-bottom: 10px;
+    }
+    .project-card a {
+      color: #1a73e8;
+      font-weight: bold;
+    }
+
+   
+    ul {
+      list-style: disc inside;
+      padding-left: 10px;
+    }
+    ul li {
+      margin-bottom: 10px;
+    }
+
+    
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 1.1rem;
+    }
+    .contact-info a {
+      color: #1a73e8;
+    }
+
+   
+    footer {
+      background: #1a2a40;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+ 
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  
+  <header>
+    <nav>
+      <h1> Gudipudi Jagadeesh Chandra Prasad</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section id="home">
+  <img src="profile/me.jpg" alt="Jagadeesh Profile" class="profile-pic">
+  <h1>Hi, I'm Jagadeesh Gudipudi</h1>
+  <p>Full Stack Developer | Python Enthusiast </p>
+</section>
+
+
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+     Passionate Full Stack Developer with expertise in Python, JavaScript, HTML, CSS, and SQL, along with strong knowledge of AI and Machine Learning concepts. Delivered real-world projects including a Plant Disease Detection and Classification system using Machine Learning, image processing, and neural networks, integrating both front-end and back-end solutions. Achieved efficient, clean, and responsive code with a focus on problem-solving and continuous learning. Certified by HackerRank, Infosys Python, and NPTEL, with experience in libraries like Pandas, NumPy, and Matplotlib. Seeking opportunities as a Full Stack or Backend Developer to build scalable, high-performance applications.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">
+        <h3>Python</h3>
+        <div class="progress"><div style="width: 85%"></div></div>
+      </div>
+      <div class="skill">
+        <h3>HTML & CSS</h3>
+        <div class="progress"><div style="width: 90%"></div></div>
+      </div>
+      <div class="skill">
+        <h3>JavaScript</h3>
+        <div class="progress"><div style="width: 75%"></div></div>
+      </div>
+      <div class="skill">
+        <h3>SQL</h3>
+        <div class="progress"><div style="width: 70%"></div></div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Plant Disease Detection</h3>
+        <p>Developed a neural network model capable of detecting and classifying plant diseases
+           using image processing. The project applies Random Forest and CNN models to identify 
+           disease-specific features such as color, texture, and shape. Evaluation was done on 
+           separate datasets, and integration testing validated the interaction between the front-end 
+           interface and the back-end API.</p>
+        <a href="#">View Project</a>
+      </div>
+      <div class="project-card">
+        <h3>YouTube Clone</h3>
+        <p>A responsive YouTube clone built with HTML and CSS, featuring a clean interface with 
+           thumbnails, search bar, and video layout similar to the original platform. This project replicates 
+           the YouTube homepage design to showcase front-end development skills using only HTML 
+           and CSS without JavaScript.</p>
+        <a href="#">View Project</a>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="education">
+    <h2>Education</h2>
+    <ul>
+      <li>BTech in Computer Science (AI), Parul University – 2025</li>
+      <li>Pre-University, Narayana Junior College – 2019–2021</li>
+      <li>High School, Damodara Public School – 2019 </li>
+    </ul>
+  </section>
+
+
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <ul>
+      <li>HackerRank Certified</li>
+      <li>Infosys Python Certification</li>
+      <li>NPTEL Certified</li>
+    </ul>
+  </section>
+
+ 
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-info">
+      <p>📧 <a href="mailto:gudipudijagadish13@gmail.com">gudipudijagadish13@gmail.com</a></p>
+      <p>🔗 <a href="https://www.linkedin.com/in/gudipudi-jagadish-chandra-02b77730a" target="_blank">LinkedIn</a></p>
+      <p>📍 Ongole, Andhra Pradesh</p>
+    </div>
+  </section>
+
+  
+  <footer>
+    <p>© 2025 Jagadeesh | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
